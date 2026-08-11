@@ -1,0 +1,24 @@
+{
+  "CognitoUserPool": {
+    "Default": {
+      "PoolId": "ap-southeast-1_dwkLW0RiX",
+      "AppClientId": "6l1caigv4dfdndbu5uvvu8263k",
+      "Region": "ap-southeast-1",
+      "AppClientSecret": "1v6tjed04ccv0n61950u24m9ot9d7qua2mtra5ms3kum2rpk5cgp"
+    }
+  },
+  "CredentialsProvider": {
+              "CognitoIdentity": {
+                  "Default": {
+                      "PoolId": "ap-southeast-1:efd83d61-8f85-41d8-9948-f3b1264a3576",
+                      "Region": "ap-southeast-1"
+                  }
+              }
+  },
+  "Auth": {
+    "Default": {
+      "authenticationFlowType": "USER_PASSWORD_AUTH"
+    }
+  }
+}
+
